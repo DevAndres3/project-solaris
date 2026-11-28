@@ -1,4 +1,5 @@
 import { postgresAdapter } from '@payloadcms/db-postgres'
+import { vercelBlobStorage } from '@payloadcms/storage-vercel-blob'
 import { lexicalEditor } from '@payloadcms/richtext-lexical'
 import { es } from '@payloadcms/translations/languages/es'
 import path from 'path'
@@ -40,7 +41,15 @@ export default buildConfig({
     pool: {
       connectionString: env.DATABASE_URL,
     },
+    // En producción las tablas se crean con migraciones versionadas (pnpm payload migrate).
+    migrationDir: path.resolve(dirname, 'migrations'),
   }),
   sharp,
-  plugins: [],
+  plugins: [
+    vercelBlobStorage({
+      enabled: Boolean(env.BLOB_READ_WRITE_TOKEN),
+      collections: { media: true },
+      token: env.BLOB_READ_WRITE_TOKEN,
+    }),
+  ],
 })
