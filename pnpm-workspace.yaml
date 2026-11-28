@@ -1,0 +1,14 @@
+allowBuilds:
+  '@embedded-postgres/windows-x64': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+minimumReleaseAgeExclude:
+  - '@payloadcms/db-postgres@3.94.2'
+  - '@payloadcms/drizzle@3.94.2'
+  - '@payloadcms/graphql@3.94.2'
+  - '@payloadcms/next@3.94.2'
+  - '@payloadcms/richtext-lexical@3.94.2'
+  - '@payloadcms/translations@3.94.2'
+  - '@payloadcms/ui@3.94.2'
+  - payload@3.94.2
