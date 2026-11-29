@@ -1,5 +1,7 @@
 # Sitio web de S.E. AGROFOT – Soluciones y Energías
 
+**Sitio publicado:** https://project-solaris-rho.vercel.app
+
 Sitio corporativo de soluciones fotovoltaicas, eléctricas e industriales para el campo colombiano, con catálogo de productos y kits, calculadora solar y, en una fase futura, tienda en línea con pasarela de pagos.
 
 ## Desarrollo local
@@ -34,10 +36,12 @@ PostgreSQL corre embebido (sin Docker): `pnpm db` lo inicia en el puerto 5433 y 
 
 ## Documentación
 
-| #   | Documento                                           | Estado    |
-| --- | --------------------------------------------------- | --------- |
-| 01  | [Stack tecnológico](docs/01-stack-tecnologico.md)   | Aprobado  |
-| 02  | [Arquitectura del sistema](docs/02-arquitectura.md) | Borrador  |
-| 03  | [Mapa del sitio](docs/03-mapa-del-sitio.md)         | Borrador  |
-| 04  | Calculadora solar                                   | Pendiente |
-| 05  | Guía de diseño                                      | Pendiente |
+| #   | Documento                                                                 | Estado    |
+| --- | ------------------------------------------------------------------------- | --------- |
+| 01  | [Stack tecnológico](docs/01-stack-tecnologico.md)                         | Aprobado  |
+| 02  | [Arquitectura del sistema](docs/02-arquitectura.md)                       | Borrador  |
+| 03  | [Mapa del sitio](docs/03-mapa-del-sitio.md)                               | Borrador  |
+| 04  | Calculadora solar                                                         | Pendiente |
+| 05  | Guía de diseño                                                            | Pendiente |
+| 06  | [Tecnologías en uso y planes](docs/06-tecnologias-y-planes.md)            | Vigente   |
+| 07  | [Manual del panel administrativo](docs/07-manual-panel-administrativo.md) | Vigente   |
